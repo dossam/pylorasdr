@@ -1,11 +1,11 @@
 import numpy as np
-from pylorasdr.phy import modulate
-from pylorasdr.gray import gray2nongray
-from pylorasdr.interleaving import interleave
-from pylorasdr.hamming import encode as hamming_enc
-from pylorasdr.whitening import whiten
-from pylorasdr.misc import ccit16, dec2bin, bin2dec
-from pylorasdr.misc import LDROMode
+from ..phy import modulate
+from ..gray import gray2nongray
+from ..interleaving import interleave
+from ..hamming import encode as hamming_enc
+from ..whitening import whiten
+from ..misc import ccit16, dec2bin, bin2dec
+from ..misc import LDROMode
 
 class Transmitter:
     def __init__(self, bw:np.uint32, sf:np.uint16, os_factor:np.uint8,

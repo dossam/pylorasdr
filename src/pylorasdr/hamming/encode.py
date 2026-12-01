@@ -1,5 +1,5 @@
 import numpy as np
-from pylorasdr.misc import G_1, G_234
+from ..misc import G_1, G_234
 
 def encode(nibbles: np.ndarray, cr: int) -> np.ndarray:
     """
