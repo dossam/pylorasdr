@@ -1,5 +1,5 @@
 import numpy as np
-from pylorasdr.misc import dec2bin
+from ..misc import dec2bin
 
 def nongray2gray(symbols: np.ndarray, bitwidth: int, binary_out: bool = True) -> np.ndarray:
     """

@@ -1,5 +1,5 @@
 import numpy as np
-from pylorasdr.misc import H_1, H_234, CB_1, CB_234
+from ..misc import H_1, H_234, CB_1, CB_234
 
 def decode(cw_in: np.ndarray, cr: int, soft_decoding: bool = False) -> np.ndarray:
     """

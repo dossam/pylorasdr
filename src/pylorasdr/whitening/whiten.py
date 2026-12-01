@@ -1,5 +1,5 @@
 import numpy as np
-from pylorasdr.misc import whitn_seq
+from ..misc import whitn_seq
 
 def whiten(byte_seq: np.ndarray, offset: np.uint8 = 0) -> np.ndarray:
     """

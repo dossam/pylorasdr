@@ -1,16 +1,16 @@
 import numpy as np
 import time
 import traceback
-from pylorasdr.phy import modulate, demodulate
-from pylorasdr.misc import CircBuffer
-from pylorasdr.misc import ReceiverState, SyncState, LDROMode
-from pylorasdr.misc import bin2dec, ccit16
-from pylorasdr.gray import nongray2gray
-from pylorasdr.interleaving import deinterleave
-from pylorasdr.hamming import decode as hamming_dec
-from pylorasdr.whitening import whiten
-from pylorasdr.phy import estimate_sto_frac
-from pylorasdr.phy import estimate_cfo_frac
+from ..phy import modulate, demodulate
+from ..misc import CircBuffer
+from ..misc import ReceiverState, SyncState, LDROMode
+from ..misc import bin2dec, ccit16
+from ..gray import nongray2gray
+from ..interleaving import deinterleave
+from ..hamming import decode as hamming_dec
+from ..whitening import whiten
+from ..phy import estimate_sto_frac
+from ..phy import estimate_cfo_frac
 
 class Receiver:
     def __init__(self, center_freq, bw, sf, os_factor, netid, preamble_len, soft_decoding = False):
